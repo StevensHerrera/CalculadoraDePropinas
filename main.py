@@ -8,11 +8,17 @@ try:
     preciocomida = float(input("Ingrese el precio de su comida: "))
 
     if preciocomida < 20:
-        print("El total de su factura es: $", preciocomida+(preciocomida*0.10))
+        propina=preciocomida*0.10
+        print("Valor de la propina: $",propina)
+        print("El total de su factura es: $", preciocomida+propina)
     elif preciocomida >= 20 <= 50:
-        print("El total de su factura es: $", preciocomida+(preciocomida*0.15))
+        propina=preciocomida*0.15
+        print("Valor de la propina: $",propina)
+        print("El total de su factura es: $", preciocomida+propina)
     elif preciocomida > 50:
-        print("El total de su factura es: $", preciocomida+(preciocomida*0.20))
+        propina=preciocomida*0.20
+        print("Valor de la propina: $",propina)
+        print("El total de su factura es: $", preciocomida+propina)
 
 except ValueError:
     print("ERROR: Ingrese un número valido para el precio")
